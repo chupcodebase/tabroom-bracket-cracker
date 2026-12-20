@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Tabroom Bracket Cracker",
+  "version": "0.18.0",
+  "description": "Reconstruct seed lists, elimination brackets, and likely paths from published Tabroom results.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tabroom.com/index/tourn/*",
+        "https://tabroom.com/index/tourn/*"
+      ],
+      "js": ["tabroom-bracket-cracker.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
