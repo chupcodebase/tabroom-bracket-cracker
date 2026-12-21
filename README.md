@@ -1,5 +1,7 @@
 # Tabroom Bracket Cracker v0.18.0
 
+Maintained by **chupcodebase**. The project aims to support every Tabroom event over time. The current release supports **Lincoln–Douglas (LD)**.
+
 Version 0.18.0 uses wins and seed ranges when the event has no usable speaker-point metrics. If a range straddles the cutoff, the break status is uncertain. Bracket, Round pairings, Find My Path, and HTML/CSV/Excel/text exports suppress speculative opponents in that mode. A layout can still be generated from posted matchups in Checks. Candidate protocol comparisons now sort missing values consistently. Seven local regression suites pass, including checks of the records-only views and four export formats.
 
 The release audit reviewed result discovery and merge behavior, ranking and missing data, the bracket and posted-round solver, UI rendering, export handling, and the extension manifest. Remaining release checks are a fresh strict live audit on Strake and Blake and a visual pass on the installed release. Partial score coverage can still make a scored bracket provisional. Posted matchup compatibility assumes the tournament uses a fixed bracket. The release bundle is for installation and review. Public packaging still needs a license and an explicit choice of anonymized fixtures.

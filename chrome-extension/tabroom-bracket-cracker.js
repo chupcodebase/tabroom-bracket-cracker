@@ -2,8 +2,8 @@
 // @name         Tabroom Bracket Cracker
 // @namespace    https://tabroom.com/
 // @version      0.18.0
-// @description  Reconstruct seed lists, elimination brackets, and likely paths from published Tabroom results.
-// @author       OpenAI Codex
+// @description  Reconstruct Lincoln–Douglas seeds and elimination brackets from published Tabroom results.
+// @author       chupcodebase
 // @match        https://www.tabroom.com/index/tourn/*
 // @match        https://tabroom.com/index/tourn/*
 // @run-at       document-idle

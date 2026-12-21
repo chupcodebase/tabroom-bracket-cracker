@@ -2,7 +2,8 @@
   "manifest_version": 3,
   "name": "Tabroom Bracket Cracker",
   "version": "0.18.0",
-  "description": "Reconstruct seed lists, elimination brackets, and likely paths from published Tabroom results.",
+  "author": "chupcodebase",
+  "description": "Reconstruct Lincoln–Douglas seeds and elimination brackets from published Tabroom results.",
   "content_scripts": [
     {
       "matches": [
